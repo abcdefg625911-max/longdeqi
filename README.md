@@ -2,9 +2,9 @@
 
 在 Minecraft Java 版的村庄和野外寻找舞厅。台下有村民观众，台上有话筒、混音台和舞台射灯。模组由 AI 辅助制作。
 
-![村民围在混音台两侧，舞台射灯穿过雾气照向舞台](docs/hall-forge-1.20.1.png)
+![村民围在混音台两侧，舞台射灯穿过雾气照向舞台](docs/hall-iterationt-r23.png)
 
-*1.0.0 实机截图 · Minecraft 1.20.1 Forge · SEUS Renewed 1.0.1 光影。不同光影设置下画面会有差异。*
+*开发版实机截图 · Minecraft 26.2 Fabric · R23 · IterationT 光影。不同光影设置下画面会有差异。*
 
 ## 下载与安装
 
